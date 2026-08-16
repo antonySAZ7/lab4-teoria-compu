@@ -1,14 +1,7 @@
 # Lab 4 - Thompson AFN
 # Antony Saz
 
-#link de youtube:
-
-Programa en Python para:
-
-- leer expresiones regulares desde un archivo,
-- construir el AFN usando el algoritmo de Thompson,
-- generar una imagen SVG del grafo,
-- simular una cadena `w` e imprimir `sí` o `no`.
+link de youtube: https://youtu.be/LNHy544LEB8
 
 ## Uso
 
