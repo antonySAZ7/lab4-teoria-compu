@@ -1,0 +1,6 @@
+# Formato: expresion ; cadena
+# Puede usar ε, eps, epsilon o dejar vacio despues de ; para la cadena vacia.
+(a* | b*)+ ; aaab
+((ε | a) | b*)* ; baba
+(a | b)*abb(a | b)* ; baabba
+0? (1?)? 0* ; 0100
